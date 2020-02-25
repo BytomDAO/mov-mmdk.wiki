@@ -136,6 +136,9 @@ send data such as:
   'client_id': '123'
 }
 
+
+For first N-1 request
+
 POST http://52.82.122.197:3000/api/v2/vapor/mov/merchant/submit-payment
 
 # Response
