@@ -56,7 +56,7 @@
 
 ```
 # Request
-First you should build the cancel order
+First you should build the order
 
 {
   'guid': '80f95d4c-65e0-4706-83d6-96e3184dddf7',
@@ -75,7 +75,7 @@ POST http://52.82.122.197:3000/api/v2/vapor/mov/merchant/build-cancel-order-tx
   'code': 200,
   'msg': '',
   'result': {
-    'data': {
+    'data': [
       'tx': {
         'hash': 'e0b8c28b7d3c25f1541db1428fabec14b164ff23abfc00fa84e5b10e8bf84f81',
         'status_fail': False,
@@ -110,12 +110,17 @@ POST http://52.82.122.197:3000/api/v2/vapor/mov/merchant/build-cancel-order-tx
         'sign_data': ['4560b3cc518fadba09cc7764f370278285025fe6fa76a05dcef5674e122bdc49']
       }],
       'fee': 0
-    }
+    ]
   }
 }
 ```
+You can see that there is N(N>=1) dictionary in data,
 
-Then you should cancel the cancel order
+For first N-1 dictionary , you should send to /api/v2/vapor/mov/merchant/submit-payment
+
+As for the last dic, you should send to /api/v2/vapor/mov/merchant/submit-place-order-tx
+
+For every data you send , you should dealing them as below:
 
 You should use secret_key to encode such data
 
@@ -130,6 +135,22 @@ send data such as:
   ],
   'client_id': '123'
 }
+
+POST http://52.82.122.197:3000/api/v2/vapor/mov/merchant/submit-payment
+
+# Response
+
+{
+    "guid":"03f8d45a-6755-44f8-8342-32c78839f1bc",
+    "raw_transaction":"070100010160015e26978b848afd77d559980e58db9b60559b716312bd1e24af7e44c6efa5c1605dffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffb0a885fd0201011600140ff923ae0944af0cfdd3eb3671db354eaa6b5795220120c44537a8d397ee09315755cd77fd02d66db015f32ba358c3bfafe20d887d041202013cffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff80c2d72f011600141e03ad3233693b551be8c86f5db062bdbe0c9f6600013dffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffc8b292cd02011600140ff923ae0944af0cfdd3eb3671db354eaa6b579500",
+    "signatures":[
+        [
+            "4f5e0b94f983ab6d98c230e7edf031951c93809af318d0bb6c362714794c38c5939df58e43ac1a45599d777386724354c0ced7bab54d19bac02c233fa9e2050a"
+        ]
+    ],
+    "memo":"mock"
+}
+
 
 POST http://52.82.122.197:3000/api/v2/vapor/mov/merchant/submit-cancel-order-tx
 
