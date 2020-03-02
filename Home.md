@@ -1,13 +1,10 @@
 # MOV Trading API Introduction
 
-###Introduction
+### Introduction
 
 Welcome to the MOV API.  Please check this document periodically for latest updates.
-
 MOV offers powerful APIs for you to integrate into your applications. 
-
 The Spot APIs require authentication with an API key which allows you to:
-
 - place and cancel orders
 - enquire order status and account info
 
