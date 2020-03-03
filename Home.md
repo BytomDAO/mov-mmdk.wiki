@@ -21,6 +21,8 @@ The Spot APIs require authentication with an API key which allows you to:
 
 [More detail of API Invocation Instruction](012security_authorization)<br>
 
+**Common API**
+  [Error code](001error_code)<br>
 
 **Spot API**
 * [Acquire Market Info](031exchange_info)<br>
@@ -30,8 +32,14 @@ The Spot APIs require authentication with an API key which allows you to:
 * [Cancel Order](034cancel_order)<br>
 * [Query Order](035query_order)<br>
 
-------
+**WebSocket API Introduction**
+  Will be published later!
 
+**Updated Logs**
+  No new updates now.
+
+
+------
 
 If any problems occur when using API, please contact us: support@8btc.com
 

@@ -3,7 +3,7 @@
 * Request description: query order
 * Request type: POST 
 * Signature required: Yes
-* Request Url:[http://52.82.122.197:3000/api/v2/vapor/account/list-addresses](http://52.82.122.197:3000/api/v2/vapor/account/list-addresses)  
+* Request Url:[http://52.82.122.197:3000/api/v2/vapor/account/list-addresses](http://52.82.122.197:3000/api/v2/vapor/account/list-orders)  
 * Request parameter: 
 
   | name | type | description |
