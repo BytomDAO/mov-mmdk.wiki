@@ -22,9 +22,6 @@ The Spot APIs require authentication with a guid and secret_key which allows you
 
 [More detail of API Invocation Instruction](012security_authorization)<br>
 
-**Common API**
-  [Error code](001error_code)<br>
-
 **Spot API**
 
 | Name          | Request                                                      | Method | Description           |
@@ -45,10 +42,18 @@ more detail
 * [Cancel Order](034cancel_order)<br>
 * [Query Order](035query_order)<br>
 
+
 **WebSocket API Introduction**
+
   Will be published later!
 
+**Error Code**
+
+  [Error code](001error_code)<br>
+  
+
 **Updated Logs**
+
   No new updates now.
 
 
