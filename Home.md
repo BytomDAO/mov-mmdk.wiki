@@ -4,7 +4,8 @@
 
 Welcome to the MOV API.  Please check this document periodically for latest updates.
 MOV offers powerful APIs for you to integrate into your applications. 
-The Spot APIs require authentication with an API key which allows you to:
+The Spot APIs require authentication with a guid and secret_key which allows you to:
+
 - place and cancel orders
 - enquire order status and account info
 
@@ -21,8 +22,19 @@ The Spot APIs require authentication with an API key which allows you to:
 
 [More detail of API Invocation Instruction](012security_authorization)<br>
 
-
 **Spot API**
+
+| Name          | Request                                                      | Method | Description           |
+| ------------- | ------------------------------------------------------------ | ------ | --------------------- |
+| exchange info | GET  [/api/spot/v1/exchange_info](http://52.82.122.197:3000/api/spot/v1/exchange_info) | GET    | acquire exchange info |
+| market depth  | GET  [/api/v2/vapor/mov/market/depth?symbol=BTC/USDT&depth=5&decimal=5](http://52.82.122.197:3000/api/v2/vapor/mov/market/depth?symbol=BTM/USDT&depth=5&decimal=5) | GET    | acquire market depth  |
+| account info  | POST  [/api/v2/vapor/account/list-addresses](http://52.82.122.197:3000/api/v2/vapor/account/list-addresses) | POST   | acquire account info  |
+| send order    | POST   [/api/v2/vapor/mov/merchant/build-place-order-tx](http://52.82.122.197:3000/api/v2/vapor/mov/merchant/build-place-order-tx) | POST   | send order            |
+| cancel order  | POST   [/api/v2/vapor/mov/merchant/build-cancel-order-tx](http://52.82.122.197:3000/api/v2/vapor/mov/merchant/build-cancel-order-tx) | POST   | cancel order          |
+| Query Order   | POST  [/api/v2/vapor/account/list-addresses](http://52.82.122.197:3000/api/v2/vapor/account/list-addresses) | POST   | query order           |
+
+more detail
+
 * [Acquire Market Info](031exchange_info)<br>
 * [Acquire Market Depth](032market_depth)<br>
 * [Acquire User Balance](033get_account_info)<br>
