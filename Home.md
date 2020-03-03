@@ -34,7 +34,7 @@ The Spot APIs require authentication with a guid and secret_key which allows you
 | account info  | POST  [/api/v2/vapor/account/list-addresses](http://52.82.122.197:3000/api/v2/vapor/account/list-addresses) | POST   | acquire account info  |
 | send order    | POST   [/api/v2/vapor/mov/merchant/build-place-order-tx](http://52.82.122.197:3000/api/v2/vapor/mov/merchant/build-place-order-tx) | POST   | send order            |
 | cancel order  | POST   [/api/v2/vapor/mov/merchant/build-cancel-order-tx](http://52.82.122.197:3000/api/v2/vapor/mov/merchant/build-cancel-order-tx) | POST   | cancel order          |
-| Query Order   | POST  [/api/v2/vapor/account/list-addresses](http://52.82.122.197:3000/api/v2/vapor/account/list-addresses) | POST   | query order           |
+| Query Order   | POST  [/api/v2/vapor/account/list-orders](http://52.82.122.197:3000/api/v2/vapor/account/list-orders) | POST   | query order           |
 
 more detail
 
