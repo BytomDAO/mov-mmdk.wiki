@@ -49,7 +49,8 @@ more detail
 
 **Error Code**
 
-  [Error code](001error_code)<br>
+* [Http Code Error](001http_code_error)<br>
+* [Send Order Error](002send_order_error)<br>
   
 
 **Updated Logs**

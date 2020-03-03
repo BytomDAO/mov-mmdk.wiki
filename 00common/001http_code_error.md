@@ -1,4 +1,4 @@
-# Http Code Info
+# Http Code Error
 
 | code | English | 中文 |
 | :--- | :--- | :---|
