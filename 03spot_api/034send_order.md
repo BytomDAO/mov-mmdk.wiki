@@ -116,7 +116,7 @@ POST http://52.82.122.197:3000/api/v2/vapor/mov/merchant/build-cancel-order-tx
 ```
 You can see that there is N(N>=1) dictionary in data,
 
-For first N-1 dictionary , you should send to /api/v2/vapor/mov/merchant/submit-payment
+For first N-1 dictionary , you should send to /api/v2/vapor/merchant/submit-payment
 
 As for the last dic, you should send to /api/v2/vapor/mov/merchant/submit-place-order-tx
 
