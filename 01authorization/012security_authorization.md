@@ -8,7 +8,9 @@
 
 ## Acquire guid and secret\_key
 
-Sign in to [Bycoin] before invoking API and get Acquire guid/secret\_key in **Account** &gt; **API**.
+Sign in to [Bycoin] before invoking API and get Acquire Mnemonic Word in **Account** &gt; **API**.
+
+Then you use mov_sdk's get_guid_using_public_key function to get guid and secret_key! It will be very safe because secret_key only used by local lib(pybtm). Only use public key to get guid.
 
 > guid: the user's id 
 > 
