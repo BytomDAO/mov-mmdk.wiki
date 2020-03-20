@@ -21,8 +21,6 @@
   | result | json | the json msg |
 
 
-
-
 * Example: 
 
 ```

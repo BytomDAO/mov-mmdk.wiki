@@ -23,6 +23,9 @@ The Spot APIs require authentication with a guid and secret_key which allows you
 [More detail of API Invocation Instruction](012security_authorization)<br>
 
 **Flash API**
+
+If you use flash api, you should run dealer in your local environment. And then you can visit dealer in below api.
+
 * [Acquire Market Info](031exchange_info)<br>
 * [Acquire Market Depth](021market_depth)<br>
 * [Send Order](022send_order)<br>
