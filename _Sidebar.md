@@ -7,6 +7,13 @@ MOV Exchange has such features.
 
 **Common API**
 
+**Flash API**
+* [Acquire Market Info](031exchange_info)<br>
+* [Acquire Market Depth](021market_depth)<br>
+* [Send Order](022send_order)<br>
+* [Cancel Order](023cancel_order)<br>
+* [Acquire User Balance](033get_account_info)<br>
+
 **Spot API**
 * [Acquire Market Info](031exchange_info)<br>
 * [Acquire Market Depth](032market_depth)<br>
