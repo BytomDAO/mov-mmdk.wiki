@@ -1,6 +1,6 @@
-# Acquire User Balance
+# Acquire Account Info
 
-* Request description: Acquire User Balance
+* Request description: Acquire Account Info
 * Request type: POST 
 * Signature required: No
 * Request Url:[http://52.82.122.197:3000/api/v2/vapor/account/list-addresses](http://52.82.122.197:3000/api/v2/vapor/account/list-addresses)  
