@@ -3,7 +3,6 @@
 * Request description: send order
 * Request type: POST 
 * Signature required: Yes
-* First do:
 * Request Url:[http://52.82.22.99:1096/api/v1/place-order](http://52.82.22.99:1096/api/v1/place-order)  
 * Request parameter: 
 

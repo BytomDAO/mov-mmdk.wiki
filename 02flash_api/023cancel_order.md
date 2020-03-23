@@ -3,7 +3,6 @@
 * Request description: cancel order
 * Request type: POST 
 * Signature required: Yes
-* First do:
 * Request Url:[http://52.82.22.99:1096/api/v1/place-order](http://52.82.122.197:3000/api/v2/vapor/mov/merchant/build-cancel-order-tx)  
 * Request parameter: 
 
