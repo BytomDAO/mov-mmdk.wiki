@@ -34,7 +34,9 @@
 
 * Then do:
 
-* Request Url:[https://bcapi.bystack.com/api/v2/vapor/mov/merchant/submit-place-order-tx](https://bcapi.bystack.com/api/v2/vapor/mov/merchant/submit-place-order-tx) 
+* First N-1 Request Url:[https://bcapi.bystack.com/api/v2/vapor/merchant/submit-payment](https://bcapi.bystack.com/api/v2/vapor/merchant/submit-payment) 
+
+* Last Request Url:[https://bcapi.bystack.com/api/v2/vapor/mov/merchant/submit-place-order-tx](https://bcapi.bystack.com/api/v2/vapor/mov/merchant/submit-place-order-tx) 
 
 * Request parameter: 
 
