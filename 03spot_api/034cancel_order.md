@@ -161,7 +161,7 @@ POST https://bcapi.bystack.com/api/v2/vapor/mov/merchant/build-cancel-order-tx
 }
 ```
 
-Then you should cancel the cancel order
+If you want to cancel the order
 
 You should use secret_key to encode such data
 
