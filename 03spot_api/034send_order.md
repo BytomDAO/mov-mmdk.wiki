@@ -65,7 +65,7 @@
   | name | type | description |
   | :--- | :--- | :---|
   | transaction_hash | string | the hash of the transaction |
-  | order_id | double | this assets's balance of the user |
+  | order_id | int | the id of the order |
 
 
 * Example: 
