@@ -36,6 +36,20 @@
 
 * First N-1 Request Url:[https://bcapi.bystack.com/api/v2/vapor/merchant/submit-payment](https://bcapi.bystack.com/api/v2/vapor/merchant/submit-payment) 
 
+* Request parameter: 
+
+  | name | type  | description |
+  | :--- | :--- | :---|
+  | guid | string | the account id |
+  | raw_transaction | string | the account id |
+  | signatures | array | the array of the sinature data |
+  
+* Return value description: 
+
+  | name | type | description |
+  | :--- | :--- | :---|
+  | transaction_hash | string | the hash of the transaction |
+
 * Last Request Url:[https://bcapi.bystack.com/api/v2/vapor/mov/merchant/submit-place-order-tx](https://bcapi.bystack.com/api/v2/vapor/mov/merchant/submit-place-order-tx) 
 
 * Request parameter: 
