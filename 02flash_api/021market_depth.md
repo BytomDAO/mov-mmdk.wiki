@@ -22,7 +22,7 @@
 
 ```
 # Request
-GET http://flashswap.bystack.com/api/v2/vapor/mov/market/depth?symbol=BTC/USDT
+GET http://flashswap.bystack.com/api/v1/market-depth?symbol=BTM/USDT
 
 
 # Response
@@ -35,22 +35,22 @@ GET http://flashswap.bystack.com/api/v2/vapor/mov/market/depth?symbol=BTC/USDT
             "fee_rate": "0.003000",
             "asks": [
                 [
-                    "0.0575",
-                    "9379.88"
+                    "0.0579",
+                    "6188.49"
                 ],
                 [
-                    "0.0576",
+                    "0.0580",
                     "160.46"
                 ]
             ],
             "bids": [
                 [
-                    "0.0564",
-                    "16300.50"
+                    "0.0566",
+                    "20918.72"
                 ],
                 [
-                    "0.0563",
-                    "4375.22"
+                    "0.0565",
+                    "4352.27"
                 ]
             ]
         }
