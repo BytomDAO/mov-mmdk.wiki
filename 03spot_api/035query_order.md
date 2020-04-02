@@ -45,18 +45,18 @@ POST https://bcapi.bystack.com/api/v2/vapor/account/list-orders
 
 status: ["open","partial","filled","cancelled","submitted"] 
 
-submitted : 已提交订单，还未上链，这种订单无法撤销
-open : 未成交
-partial : 部分成交
-filled : 全部成交
-cancelled : 已撤单
+submitted : already submited order, buy is not in chain, the order can't be cancelled! // 已提交订单，还未上链，这种订单无法撤销
+open : the order is open, not traded // 未成交
+partial : the order is open, part traded // 部分成交
+filled : the order is closed, alltraded //全部成交
+cancelled : the order is closed, cancelled // 已撤单
 
 
 side: ["", "buy", "sell"]
 
-"", 指买单、卖单都查询
-"buy", 指只查询买单
-"sell", 指只查询卖单
+"", query buy,sell orders // 指买单、卖单都查询
+"buy", only query buy orders // 指只查询买单
+"sell", only query sell orders // 指只查询卖单
 
 
 # Response
