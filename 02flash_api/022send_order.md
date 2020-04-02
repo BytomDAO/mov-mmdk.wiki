@@ -3,7 +3,7 @@
 * Request description: send order
 * Request type: POST 
 * Signature required: Yes
-* Request Url:[http://52.82.22.99:1096/api/v1/place-order](http://52.82.22.99:1096/api/v1/place-order)  
+* Request Url:[http://127.0.0.1:1024/api/v1/place-order](http://127.0.0.1:1024/api/v1/place-order)  
 * Request parameter: 
 
   | name | type | description|
@@ -26,7 +26,7 @@
 
 ```
 # Request
-POST http://52.82.22.99:1096/api/v1/place-order
+POST http://127.0.0.1:1024/api/v1/place-order
 
 {
   'price': '6100',

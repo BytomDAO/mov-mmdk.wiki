@@ -4,7 +4,7 @@
 * Request type: POST 
 * Signature required: Yes
 * First do:
-* Request Url:[http://52.82.122.197:3000/api/v2/vapor/mov/merchant/build-place-order-tx](http://52.82.122.197:3000/api/v2/vapor/mov/merchant/build-place-order-tx)  
+* Request Url:[https://bcapi.bystack.com/api/v2/vapor/mov/merchant/build-place-order-tx](https://bcapi.bystack.com/api/v2/vapor/mov/merchant/build-place-order-tx)  
 * Request parameter: 
 
   | name | type | description|
@@ -34,7 +34,7 @@
 
 * Then do:
 
-* Request Url:[http://52.82.122.197:3000/api/v2/vapor/mov/merchant/submit-place-order-tx](http://52.82.122.197:3000/api/v2/vapor/mov/merchant/submit-place-order-tx) 
+* Request Url:[https://bcapi.bystack.com/api/v2/vapor/mov/merchant/submit-place-order-tx](https://bcapi.bystack.com/api/v2/vapor/mov/merchant/submit-place-order-tx) 
 
 * Request parameter: 
 
@@ -66,7 +66,7 @@ First you should build the order
   'symbol': 'BTC/USDT'
 }
 
-POST http://52.82.122.197:3000/api/v2/vapor/mov/merchant/build-cancel-order-tx
+POST https://bcapi.bystack.com/api/v2/vapor/mov/merchant/build-cancel-order-tx
 
 
 # Response
@@ -139,7 +139,7 @@ send data such as:
 
 For first N-1 request
 
-POST http://52.82.122.197:3000/api/v2/vapor/merchant/submit-payment
+POST https://bcapi.bystack.com/api/v2/vapor/merchant/submit-payment
 
 # Response
 
@@ -155,7 +155,7 @@ POST http://52.82.122.197:3000/api/v2/vapor/merchant/submit-payment
 }
 
 
-POST http://52.82.122.197:3000/api/v2/vapor/mov/merchant/submit-place-order-tx
+POST https://bcapi.bystack.com/api/v2/vapor/mov/merchant/submit-place-order-tx
 
 
 # Response

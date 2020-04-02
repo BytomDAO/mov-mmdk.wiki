@@ -1,7 +1,7 @@
 # API Invocation Instruction
 1. All requests based on the Http protocol .
 2. All input and output data are in JSON format.
-3. Visit Root URL: http://52.82.122.197:3000
+3. Visit Root URL: https://bcapi.bystack.com
 4. Install pybtm first, pip3 install pybtm
 5. Signature is required for trading API related interfaces. The signature data is placed in the body of the HTTP request. No signature is required for market API related interfaces.
 6. **Rate limit: Now are no limited!**

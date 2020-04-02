@@ -3,7 +3,7 @@
 * Request description: Acquire Account Info
 * Request type: POST 
 * Signature required: No
-* Request Url:[http://52.82.122.197:3000/api/v2/vapor/account/list-addresses](http://52.82.122.197:3000/api/v2/vapor/account/list-addresses)  
+* Request Url:[https://bcapi.bystack.com/api/v2/vapor/account/list-addresses](https://bcapi.bystack.com/api/v2/vapor/account/list-addresses)  
 * Request parameter: 
 
   | name | type | description |
@@ -30,7 +30,7 @@
 
 ```
 # Request
-POST http://52.82.122.197:3000/api/v2/vapor/account/list-addresses
+POST https://bcapi.bystack.com/api/v2/vapor/account/list-addresses
 
 # Response
 

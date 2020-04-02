@@ -3,7 +3,7 @@
 * Request description: acquire exchange info
 * Request type: GET 
 * Signature required: No
-* Request Url:[http://52.82.122.197:3000/api/spot/v1/exchange_info](http://52.82.122.197:3000/api/spot/v1/exchange_info)  
+* Request Url:[https://bcapi.bystack.com/api/spot/v1/exchange_info](https://bcapi.bystack.com/api/spot/v1/exchange_info)  
 * Request parameter: 
 
   | name | type | description |
@@ -25,7 +25,7 @@
 
 ```
 # Request
-GET http://52.82.122.197:3000/api/spot/v1/exchange_info
+GET https://bcapi.bystack.com/api/spot/v1/exchange_info
 # Response
 {
 	'code': 200,

@@ -3,7 +3,7 @@
 * Request description: query order
 * Request type: POST 
 * Signature required: Yes
-* Request Url:[http://52.82.122.197:3000/api/v2/vapor/account/list-orders](http://52.82.122.197:3000/api/v2/vapor/account/list-orders)  
+* Request Url:[https://bcapi.bystack.com/api/v2/vapor/account/list-orders](https://bcapi.bystack.com/api/v2/vapor/account/list-orders)  
 * Request parameter: 
 
   | name | type | description |
@@ -32,7 +32,7 @@
 
 ```
 # Request
-POST http://52.82.122.197:3000/api/v2/vapor/account/list-orders
+POST https://bcapi.bystack.com/api/v2/vapor/account/list-orders
 
 {
   'guid': '80f95d4c-65e0-4706-83d6-96e3184dddf7',
