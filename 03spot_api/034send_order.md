@@ -57,7 +57,7 @@
   | name | type  | description |
   | :--- | :--- | :---|
   | guid | string | the account id |
-  | raw_transaction | string | the account id |
+  | raw_transaction | string | the transaction info |
   | signatures | array | the array of the sinature data |
   
 * Return value description: 
