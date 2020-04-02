@@ -3,7 +3,7 @@
 * Request description: acquire exchange info
 * Request type: GET 
 * Signature required: No
-* Request Url:[https://bcapi.bystack.com/api/spot/v1/exchange_info](https://bcapi.bystack.com/api/spot/v1/exchange_info)  
+* Request Url:[https://bcapi.bystack.com/api/v2/vapor/mov/common/symbols](https://bcapi.bystack.com/api/v2/vapor/mov/common/symbols)  
 * Request parameter: 
 
   | name | type | description |
@@ -25,91 +25,62 @@
 
 ```
 # Request
-GET https://bcapi.bystack.com/api/spot/v1/exchange_info
+GET https://bcapi.bystack.com/api/v2/vapor/mov/common/symbols
 # Response
 {
-	'code': 200,
-	'msg': '',
-	'result': {
-		'data': [{
-			'base_currency': 'ETH',
-			'quote_currency': 'BTC',
-			'price_decimal': 6,
-			'amount_decimal': 4,
-			'base_asset': {
-				'asset_id': 'a0889e1080999e59ed552865a1d3ee677202796222141ccc3552041708aad76c',
-				'icon': 'https://cdn.bystack.com/bystack/logo/eth.png'
-			},
-			'quote_asset': {
-				'asset_id': 'd50a426bdaaf1458d161aba4d8c3ebdd095eac7e1bbeb4a0252a3737ccf2d492',
-				'icon': 'https://cdn.bystack.com/bystack/logo/btc.png'
-			}
-		}, {
-			'base_currency': 'BTC',
-			'quote_currency': 'USDT',
-			'price_decimal': 2,
-			'amount_decimal': 6,
-			'base_asset': {
-				'asset_id': 'd50a426bdaaf1458d161aba4d8c3ebdd095eac7e1bbeb4a0252a3737ccf2d492',
-				'icon': 'https://cdn.bystack.com/bystack/logo/btc.png'
-			},
-			'quote_asset': {
-				'asset_id': '4483893ef7d9aac788c0e9e49a12398c1d35a2172adb1c8dc551fd169a6f5703',
-				'icon': 'https://cdn.bystack.com/bystack/logo/usdt.png'
-			}
-		}, {
-			'base_currency': 'BTM',
-			'quote_currency': 'BTC',
-			'price_decimal': 8,
-			'amount_decimal': 2,
-			'base_asset': {
-				'asset_id': 'ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff',
-				'icon': 'https://cdn.bystack.com/bystack/logo/btm.png'
-			},
-			'quote_asset': {
-				'asset_id': 'd50a426bdaaf1458d161aba4d8c3ebdd095eac7e1bbeb4a0252a3737ccf2d492',
-				'icon': 'https://cdn.bystack.com/bystack/logo/btc.png'
-			}
-		}, {
-			'base_currency': 'ETH',
-			'quote_currency': 'USDT',
-			'price_decimal': 2,
-			'amount_decimal': 4,
-			'base_asset': {
-				'asset_id': 'a0889e1080999e59ed552865a1d3ee677202796222141ccc3552041708aad76c',
-				'icon': 'https://cdn.bystack.com/bystack/logo/eth.png'
-			},
-			'quote_asset': {
-				'asset_id': '4483893ef7d9aac788c0e9e49a12398c1d35a2172adb1c8dc551fd169a6f5703',
-				'icon': 'https://cdn.bystack.com/bystack/logo/usdt.png'
-			}
-		}, {
-			'base_currency': 'BTM',
-			'quote_currency': 'ETH',
-			'price_decimal': 8,
-			'amount_decimal': 2,
-			'base_asset': {
-				'asset_id': 'ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff',
-				'icon': 'https://cdn.bystack.com/bystack/logo/btm.png'
-			},
-			'quote_asset': {
-				'asset_id': 'a0889e1080999e59ed552865a1d3ee677202796222141ccc3552041708aad76c',
-				'icon': 'https://cdn.bystack.com/bystack/logo/eth.png'
-			}
-		}, {
-			'base_currency': 'BTM',
-			'quote_currency': 'USDT',
-			'price_decimal': 4,
-			'amount_decimal': 2,
-			'base_asset': {
-				'asset_id': 'ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff',
-				'icon': 'https://cdn.bystack.com/bystack/logo/btm.png'
-			},
-			'quote_asset': {
-				'asset_id': '4483893ef7d9aac788c0e9e49a12398c1d35a2172adb1c8dc551fd169a6f5703',
-				'icon': 'https://cdn.bystack.com/bystack/logo/usdt.png'
-			}
-		}]
-	}
+    "code": 200,
+    "msg": "",
+    "result": {
+        "data": [
+            {
+                "base_currency": "BTM",
+                "quote_currency": "USDT",
+                "price_decimal": 4,
+                "amount_decimal": 2,
+                "base_asset": {
+                    "asset_id": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+                    "icon": "https://cdn.bystack.com/bystack/logo/btm_vapor.png",
+                    "decimals": 8
+                },
+                "quote_asset": {
+                    "asset_id": "184e1cc4ee4845023888810a79eed7a42c02c544cf2c61ceac05e176d575bd46",
+                    "icon": "https://cdn.bystack.com/bystack/logo/usdt_vapor.png",
+                    "decimals": 6
+                }
+            },
+            {
+                "base_currency": "ETH",
+                "quote_currency": "USDT",
+                "price_decimal": 2,
+                "amount_decimal": 4,
+                "base_asset": {
+                    "asset_id": "78de44ffa1bce37b757c9eae8925b5f199dc4621b412ef0f3f46168865284a93",
+                    "icon": "https://cdn.bystack.com/bystack/logo/eth_vapor.png",
+                    "decimals": 9
+                },
+                "quote_asset": {
+                    "asset_id": "184e1cc4ee4845023888810a79eed7a42c02c544cf2c61ceac05e176d575bd46",
+                    "icon": "https://cdn.bystack.com/bystack/logo/usdt_vapor.png",
+                    "decimals": 6
+                }
+            },
+            {
+                "base_currency": "BTM",
+                "quote_currency": "ETH",
+                "price_decimal": 8,
+                "amount_decimal": 2,
+                "base_asset": {
+                    "asset_id": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+                    "icon": "https://cdn.bystack.com/bystack/logo/btm_vapor.png",
+                    "decimals": 8
+                },
+                "quote_asset": {
+                    "asset_id": "78de44ffa1bce37b757c9eae8925b5f199dc4621b412ef0f3f46168865284a93",
+                    "icon": "https://cdn.bystack.com/bystack/logo/eth_vapor.png",
+                    "decimals": 9
+                }
+            }
+        ]
+    }
 }
 ```

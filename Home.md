@@ -36,7 +36,7 @@ If you use flash api, you should run dealer in your local environment. And then 
 
 | Name          | Request                                                      | Method | Description           |
 | ------------- | ------------------------------------------------------------ | ------ | --------------------- |
-| exchange info | GET  [/api/spot/v1/exchange_info](https://bcapi.bystack.com/api/spot/v1/exchange_info) | GET    | acquire exchange info |
+| exchange info | GET  [/api/spot/v1/exchange_info](https://bcapi.bystack.com/api/v2/vapor/mov/common/symbols) | GET    | acquire exchange info |
 | market depth  | GET  [/api/v2/vapor/mov/market/depth?symbol=BTC/USDT&depth=5&decimal=5](https://bcapi.bystack.com/api/v2/vapor/mov/market/depth?symbol=BTM/USDT&depth=5&decimal=5) | GET    | acquire market depth  |
 | account info  | POST  [/api/v2/vapor/account/list-addresses](https://bcapi.bystack.com/api/v2/vapor/account/list-addresses) | POST   | acquire account info  |
 | send order    | POST   [/api/v2/vapor/mov/merchant/build-place-order-tx](https://bcapi.bystack.com/api/v2/vapor/mov/merchant/build-place-order-tx) | POST   | send order            |
