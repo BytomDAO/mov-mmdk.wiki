@@ -8,7 +8,7 @@
 
   | name | type | description |
   | :--- | :--- | :---|
-  | symbol | string | the account id |
+  | symbol | string | trade-pair |
   | side | string | buy/sell |
 
 * Return value description: 
