@@ -3,7 +3,7 @@
 * Request description: acquire exchange info
 * Request type: GET 
 * Signature required: No
-* Request Url:[https://bcapi.bystack.com/api/v2/vapor/mov/common/symbols](https://bcapi.bystack.com/api/v2/vapor/mov/common/symbols)  
+* Request Url:[https://bcapi.blockmeta.com/api/v2/vapor/mov/common/symbols](https://bcapi.blockmeta.com/api/v2/vapor/mov/common/symbols)  
 * Request parameter: 
 
   | name | type | description |
@@ -25,7 +25,7 @@
 
 ```
 # Request
-GET https://bcapi.bystack.com/api/v2/vapor/mov/common/symbols
+GET https://bcapi.blockmeta.com/api/v2/vapor/mov/common/symbols
 # Response
 {
     "code": 200,

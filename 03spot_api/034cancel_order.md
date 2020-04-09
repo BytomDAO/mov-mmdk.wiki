@@ -4,7 +4,7 @@
 * Request type: POST 
 * Signature required: Yes
 * First do:
-* Request Url:[https://bcapi.bystack.com/api/v2/vapor/mov/merchant/build-cancel-order-tx](https://bcapi.bystack.com/api/v2/vapor/mov/merchant/build-cancel-order-tx)  
+* Request Url:[https://bcapi.blockmeta.com/api/v2/vapor/mov/merchant/build-cancel-order-tx](https://bcapi.blockmeta.com/api/v2/vapor/mov/merchant/build-cancel-order-tx)  
 * Request parameter: 
 
   | name | type | description |
@@ -30,7 +30,7 @@
 
 
 * Then do:
-* Request Url:[https://bcapi.bystack.com/api/v2/vapor/mov/merchant/submit-cancel-order-tx](https://bcapi.bystack.com/api/v2/vapor/mov/merchant/submit-cancel-order-tx) 
+* Request Url:[https://bcapi.blockmeta.com/api/v2/vapor/mov/merchant/submit-cancel-order-tx](https://bcapi.blockmeta.com/api/v2/vapor/mov/merchant/submit-cancel-order-tx) 
 
 * Request parameter: 
 
@@ -64,7 +64,7 @@ First you should build the cancel order
   'symbol': 'BTC/USDT'
 }
 
-POST https://bcapi.bystack.com/api/v2/vapor/mov/merchant/build-cancel-order-tx
+POST https://bcapi.blockmeta.com/api/v2/vapor/mov/merchant/build-cancel-order-tx
 
 
 # Response
@@ -181,7 +181,7 @@ send data such as:
   'client_id': '123'
 }
 
-POST https://bcapi.bystack.com/api/v2/vapor/mov/merchant/submit-cancel-order-tx
+POST https://bcapi.blockmeta.com/api/v2/vapor/mov/merchant/submit-cancel-order-tx
 
 
 # Response
