@@ -1,4 +1,4 @@
-# Acquire Account Info
+# Acquire Account Info V2 Version
 
 * Request description: Acquire Account Info
 * Request type: GET 
@@ -105,6 +105,7 @@ POST https://bcapi.blockmeta.com/api/v2/vapor/account/list-addresses
 
 ```
 
+# Acquire Account Info V3 Version
 
 * Request description: Acquire Account Info
 * Request type: GET 

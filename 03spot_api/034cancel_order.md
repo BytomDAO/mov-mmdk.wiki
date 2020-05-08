@@ -1,4 +1,4 @@
-# Cancel Order
+# Cancel Order V2 Version
 
 * Request description: cancel order
 * Request type: POST 
@@ -196,7 +196,7 @@ POST https://bcapi.blockmeta.com/api/v2/vapor/mov/merchant/submit-cancel-order-t
 }
 ```
 
-v3 version
+# Cancel Order V3 Version
 
 * Request description: cancel order
 * Request type: POST 

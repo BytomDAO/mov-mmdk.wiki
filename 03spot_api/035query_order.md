@@ -1,4 +1,4 @@
-# Query Order
+# Query Order V2 Version
 
 * Request description: query order
 * Request type: POST 
@@ -97,7 +97,7 @@ side: ["", "buy", "sell"]
 }
 ```
 
-v3 version
+# Query Order V3 Version
 
 * Request description: query order
 * Request type: POST 
