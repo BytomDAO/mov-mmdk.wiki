@@ -3,7 +3,7 @@
 * Request description: acquire market depth
 * Request type: GET 
 * Signature required: No
-* Request Url:[https://bcapi.bystack.com/api/v2/vapor/mov/market/depth?symbol=BTC/USDT&depth=5](https://bcapi.bystack.com/api/v2/vapor/mov/market/depth?symbol=BTM/USDT&depth=5)  
+* Request Url:[https://bcapi.movapi.com/api/v2/vapor/mov/market/depth?symbol=BTC/USDT&depth=5](https://bcapi.movapi.com/api/v2/vapor/mov/market/depth?symbol=BTM/USDT&depth=5)  
 * Request parameter: 
 
   | name | type | description|
@@ -24,7 +24,7 @@
 
 ```
 # Request
-GET https://bcapi.bystack.com/api/v3/vapor/mov/market/depth?symbol=BTM/USDT&depth=5
+GET https://bcapi.movapi.com/api/v3/vapor/mov/market/depth?symbol=BTM/USDT&depth=5
 
 
 # Response

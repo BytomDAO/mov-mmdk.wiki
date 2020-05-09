@@ -4,7 +4,7 @@
 * Request type: POST 
 * Signature required: Yes
 * First do:
-* Request Url:[https://bcapi.blockmeta.com/api/v2/vapor/mov/merchant/build-cancel-order-tx](https://bcapi.blockmeta.com/api/v2/vapor/mov/merchant/build-cancel-order-tx)  
+* Request Url:[https://bcapi.movapi.com/api/v2/vapor/mov/merchant/build-cancel-order-tx](https://bcapi.movapi.com/api/v2/vapor/mov/merchant/build-cancel-order-tx)  
 * Request parameter: 
 
   | name | type | description |
@@ -30,7 +30,7 @@
 
 
 * Then do:
-* Request Url:[https://bcapi.blockmeta.com/api/v2/vapor/mov/merchant/submit-cancel-order-tx](https://bcapi.blockmeta.com/api/v2/vapor/mov/merchant/submit-cancel-order-tx) 
+* Request Url:[https://bcapi.movapi.com/api/v2/vapor/mov/merchant/submit-cancel-order-tx](https://bcapi.movapi.com/api/v2/vapor/mov/merchant/submit-cancel-order-tx) 
 
 * Request parameter: 
 
@@ -60,7 +60,7 @@ First you should build the cancel order
   'order_id':5
 }
 
-POST https://bcapi.blockmeta.com/api/v2/vapor/mov/merchant/build-cancel-order-tx
+POST https://bcapi.movapi.com/api/v2/vapor/mov/merchant/build-cancel-order-tx
 
 
 # Response
@@ -177,7 +177,7 @@ send data such as:
   'client_id': '123'
 }
 
-POST https://bcapi.blockmeta.com/api/v2/vapor/mov/merchant/submit-cancel-order-tx
+POST https://bcapi.movapi.com/api/v2/vapor/mov/merchant/submit-cancel-order-tx
 
 
 # Response
@@ -202,7 +202,7 @@ POST https://bcapi.blockmeta.com/api/v2/vapor/mov/merchant/submit-cancel-order-t
 * Request type: POST 
 * Signature required: Yes
 * First do:
-* Request Url:[https://bcapi.bystack.com/api/v3/vapor/mov/merchant/build-cancel-order-tx?address="您的侧链地址"](https://bcapi.bystack.com/api/v3/vapor/mov/merchant/build-cancel-order-tx?address="您的侧链地址")  
+* Request Url:[https://bcapi.movapi.com/api/v3/vapor/mov/merchant/build-cancel-order-tx?address="您的侧链地址"](https://bcapi.movapi.com/api/v3/vapor/mov/merchant/build-cancel-order-tx?address="您的侧链地址")  
 * Request parameter: 
 
   | name | type | description |
@@ -227,7 +227,7 @@ POST https://bcapi.blockmeta.com/api/v2/vapor/mov/merchant/submit-cancel-order-t
 
 
 * Then do:
-* Request Url:[https://bcapi.blockmeta.com/api/v3/vapor/mov/merchant/submit-cancel-order-tx?address=您的侧链地址](https://bcapi.blockmeta.com/api/v3/vapor/mov/merchant/submit-cancel-order-tx?address=您的侧链地址) 
+* Request Url:[https://bcapi.movapi.com/api/v3/vapor/mov/merchant/submit-cancel-order-tx?address=您的侧链地址](https://bcapi.movapi.com/api/v3/vapor/mov/merchant/submit-cancel-order-tx?address=您的侧链地址) 
 
 * Request parameter: 
 
@@ -256,7 +256,7 @@ First you should build the cancel order
   'order_id': 5
 }
 
-POST https://bcapi.bystack.com/api/v3/vapor/mov/merchant/build-cancel-order-tx?address="您的侧链地址"
+POST https://bcapi.movapi.com/api/v3/vapor/mov/merchant/build-cancel-order-tx?address="您的侧链地址"
 
 
 # Response
@@ -372,7 +372,7 @@ send data such as:
   'client_id': '123'
 }
 
-POST https://bcapi.blockmeta.com/api/v3/vapor/mov/merchant/submit-cancel-order-tx
+POST https://bcapi.movapi.com/api/v3/vapor/mov/merchant/submit-cancel-order-tx
 
 
 # Response

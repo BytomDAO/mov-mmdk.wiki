@@ -3,7 +3,7 @@
 * Request description: acquire market depth
 * Request type: GET 
 * Signature required: No
-* Request Url:[http://flashswap.bystack.com/api/v1/market-depth?symbol=BTM/USDT](http://flashswap.bystack.com/api/v1/market-depth?symbol=BTM/USDT)  
+* Request Url:[http://flashswap.movapi.com/api/v1/market-depth?symbol=BTM/USDT](http://flashswap.movapi.com/api/v1/market-depth?symbol=BTM/USDT)  
 * Request parameter: 
 
   | name | type | description|
@@ -22,7 +22,7 @@
 
 ```
 # Request
-GET http://flashswap.bystack.com/api/v1/market-depth?symbol=BTM/USDT
+GET http://flashswap.movapi.com/api/v1/market-depth?symbol=BTM/USDT
 
 
 # Response

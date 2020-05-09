@@ -15,7 +15,7 @@ The Spot APIs require authentication with a guid and secret_key which allows you
 
 1. All requests based on the Http protocol .
 2. All input and output data are in JSON format.
-3. Visit Root URL: https://bcapi.bystack.com
+3. Visit Root URL: https://bcapi.movapi.com
 4. Install pybtm first, pip3 install pybtm
 5. Signature is required for trading API related interfaces. The signature data is placed in the authorization header of the HTTP header and authorization is the signature result string. No signature is required for market API related interfaces.
 6. **Rate limit: Now are no limited!**
@@ -36,12 +36,12 @@ If you use flash api, you should run dealer in your local environment. And then 
 
 | Name          | Request                                                      | Method | Description           |
 | ------------- | ------------------------------------------------------------ | ------ | --------------------- |
-| exchange info | GET  [/api/spot/v1/exchange_info](https://bcapi.bystack.com/api/v2/vapor/mov/common/symbols) | GET    | acquire exchange info |
-| market depth  | GET  [/api/v2/vapor/mov/market/depth?symbol=BTC/USDT&depth=5](https://bcapi.bystack.com/api/v2/vapor/mov/market/depth?symbol=BTM/USDT&depth=5) | GET    | acquire market depth  |
-| account info  | POST  [/api/v2/vapor/account/list-addresses](https://bcapi.bystack.com/api/v2/vapor/account/list-addresses) | POST   | acquire account info  |
-| send order    | POST   [/api/v2/vapor/mov/merchant/build-place-order-tx](https://bcapi.bystack.com/api/v2/vapor/mov/merchant/build-place-order-tx) | POST   | send order            |
-| cancel order  | POST   [/api/v2/vapor/mov/merchant/build-cancel-order-tx](https://bcapi.bystack.com/api/v2/vapor/mov/merchant/build-cancel-order-tx) | POST   | cancel order          |
-| Query Order   | POST  [/api/v2/vapor/account/list-orders](https://bcapi.bystack.com/api/v2/vapor/account/list-orders) | POST   | query order           |
+| exchange info | GET  [/api/spot/v1/exchange_info](https://bcapi.movapi.com/api/v2/vapor/mov/common/symbols) | GET    | acquire exchange info |
+| market depth  | GET  [/api/v2/vapor/mov/market/depth?symbol=BTC/USDT&depth=5](https://bcapi.movapi.com/api/v2/vapor/mov/market/depth?symbol=BTM/USDT&depth=5) | GET    | acquire market depth  |
+| account info  | POST  [/api/v2/vapor/account/list-addresses](https://bcapi.movapi.com/api/v2/vapor/account/list-addresses) | POST   | acquire account info  |
+| send order    | POST   [/api/v2/vapor/mov/merchant/build-place-order-tx](https://bcapi.movapi.com/api/v2/vapor/mov/merchant/build-place-order-tx) | POST   | send order            |
+| cancel order  | POST   [/api/v2/vapor/mov/merchant/build-cancel-order-tx](https://bcapi.movapi.com/api/v2/vapor/mov/merchant/build-cancel-order-tx) | POST   | cancel order          |
+| Query Order   | POST  [/api/v2/vapor/account/list-orders](https://bcapi.movapi.com/api/v2/vapor/account/list-orders) | POST   | query order           |
 
 more detail
 

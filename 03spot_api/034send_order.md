@@ -4,7 +4,7 @@
 * Request type: POST 
 * Signature required: Yes
 * First do:
-* Request Url:[https://bcapi.blockmeta.com/api/v2/vapor/mov/merchant/build-place-order-tx](https://bcapi.blockmeta.com/api/v2/vapor/mov/merchant/build-place-order-tx)  
+* Request Url:[https://bcapi.movapi.com/api/v2/vapor/mov/merchant/build-place-order-tx](https://bcapi.movapi.com/api/v2/vapor/mov/merchant/build-place-order-tx)  
 * Request parameter: 
 
   | name | type | description|
@@ -34,7 +34,7 @@
 
 * Then do:
 
-* First N-1 Request Url:[https://bcapi.blockmeta.com/api/v2/vapor/merchant/submit-payment](https://bcapi.blockmeta.com/api/v2/vapor/merchant/submit-payment) 
+* First N-1 Request Url:[https://bcapi.movapi.com/api/v2/vapor/merchant/submit-payment](https://bcapi.movapi.com/api/v2/vapor/merchant/submit-payment) 
 
 * Request parameter: 
 
@@ -50,7 +50,7 @@
   | :--- | :--- | :---|
   | transaction_hash | string | the hash of the transaction |
 
-* Last Request Url:[https://bcapi.blockmeta.com/api/v2/vapor/mov/merchant/submit-place-order-tx](https://bcapi.blockmeta.com/api/v2/vapor/mov/merchant/submit-place-order-tx) 
+* Last Request Url:[https://bcapi.movapi.com/api/v2/vapor/mov/merchant/submit-place-order-tx](https://bcapi.movapi.com/api/v2/vapor/mov/merchant/submit-place-order-tx) 
 
 * Request parameter: 
 
@@ -82,7 +82,7 @@ First you should build the order
   'symbol': 'BTC/USDT'
 }
 
-POST https://bcapi.blockmeta.com/api/v2/vapor/mov/merchant/build-cancel-order-tx
+POST https://bcapi.movapi.com/api/v2/vapor/mov/merchant/build-cancel-order-tx
 
 
 # Response
@@ -155,7 +155,7 @@ send data such as:
 
 For first N-1 request
 
-POST https://bcapi.blockmeta.com/api/v2/vapor/merchant/submit-payment
+POST https://bcapi.movapi.com/api/v2/vapor/merchant/submit-payment
 
 # Response
 
@@ -171,7 +171,7 @@ POST https://bcapi.blockmeta.com/api/v2/vapor/merchant/submit-payment
 }
 
 
-POST https://bcapi.blockmeta.com/api/v2/vapor/mov/merchant/submit-place-order-tx
+POST https://bcapi.movapi.com/api/v2/vapor/mov/merchant/submit-place-order-tx
 
 
 # Response
@@ -198,7 +198,7 @@ POST https://bcapi.blockmeta.com/api/v2/vapor/mov/merchant/submit-place-order-tx
 * Request type: POST 
 * Signature required: Yes
 * First do:
-* Request Url:[https://bcapi.blockmeta.com/api/v3/vapor/mov/merchant/build-place-order-tx?address=您的侧链地址](https://bcapi.blockmeta.com/api/v3/vapor/mov/merchant/build-place-order-tx?address=您的侧链地址)  
+* Request Url:[https://bcapi.movapi.com/api/v3/vapor/mov/merchant/build-place-order-tx?address=您的侧链地址](https://bcapi.movapi.com/api/v3/vapor/mov/merchant/build-place-order-tx?address=您的侧链地址)  
 * Request parameter: 
 
   | name | type | description|
@@ -227,7 +227,7 @@ POST https://bcapi.blockmeta.com/api/v2/vapor/mov/merchant/submit-place-order-tx
 
 * Then do:
 
-* First N-1 Request Url:[https://bcapi.blockmeta.com/api/v3/vapor/merchant/submit-payment?address=您的侧链地址](https://bcapi.blockmeta.com/api/v3/vapor/merchant/submit-payment?address=您的侧链地址) 
+* First N-1 Request Url:[https://bcapi.movapi.com/api/v3/vapor/merchant/submit-payment?address=您的侧链地址](https://bcapi.movapi.com/api/v3/vapor/merchant/submit-payment?address=您的侧链地址) 
 
 * Request parameter: 
 
@@ -242,7 +242,7 @@ POST https://bcapi.blockmeta.com/api/v2/vapor/mov/merchant/submit-place-order-tx
   | :--- | :--- | :---|
   | transaction_hash | string | the hash of the transaction |
 
-* Last Request Url:[https://bcapi.blockmeta.com/api/v3/vapor/mov/merchant/submit-place-order-tx?address=您的侧链地址](https://bcapi.blockmeta.com/api/v3/vapor/mov/merchant/submit-place-order-tx?address=您的侧链地址) 
+* Last Request Url:[https://bcapi.movapi.com/api/v3/vapor/mov/merchant/submit-place-order-tx?address=您的侧链地址](https://bcapi.movapi.com/api/v3/vapor/mov/merchant/submit-place-order-tx?address=您的侧链地址) 
 
 * Request parameter: 
 
@@ -273,7 +273,7 @@ First you should build the order
   'symbol': 'BTC/USDT'
 }
 
-POST https://bcapi.blockmeta.com/api/v3/vapor/mov/merchant/build-cancel-order-tx?address=您的侧链地址
+POST https://bcapi.movapi.com/api/v3/vapor/mov/merchant/build-cancel-order-tx?address=您的侧链地址
 
 
 # Response
@@ -345,7 +345,7 @@ send data such as:
 
 For first N-1 request
 
-POST https://bcapi.blockmeta.com/api/v3/vapor/merchant/submit-payment?address=您的侧链地址
+POST https://bcapi.movapi.com/api/v3/vapor/merchant/submit-payment?address=您的侧链地址
 
 # Response
 
@@ -360,7 +360,7 @@ POST https://bcapi.blockmeta.com/api/v3/vapor/merchant/submit-payment?address=�
 }
 
 
-POST https://bcapi.blockmeta.com/api/v3/vapor/mov/merchant/submit-place-order-tx?address=您的侧链地址
+POST https://bcapi.movapi.com/api/v3/vapor/mov/merchant/submit-place-order-tx?address=您的侧链地址
 
 
 # Response

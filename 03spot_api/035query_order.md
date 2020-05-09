@@ -3,7 +3,7 @@
 * Request description: query order
 * Request type: POST 
 * Signature required: Yes
-* Request Url:[https://bcapi.bystack.com/api/v2/vapor/account/list-orders](https://bcapi.bystack.com/api/v2/vapor/account/list-orders)  
+* Request Url:[https://bcapi.movapi.com/api/v2/vapor/account/list-orders](https://bcapi.movapi.com/api/v2/vapor/account/list-orders)  
 * Request parameter: 
 
   | name | type | description |
@@ -32,7 +32,7 @@
 
 ```
 # Request
-POST https://bcapi.bystack.com/api/v2/vapor/account/list-orders
+POST https://bcapi.movapi.com/api/v2/vapor/account/list-orders
 
 {
   'guid': '80f95d4c-65e0-4706-83d6-96e3184dddf7',
@@ -102,7 +102,7 @@ side: ["", "buy", "sell"]
 * Request description: query order
 * Request type: POST 
 * Signature required: Yes
-* Request Url:[https://bcapi.bystack.com/api/v3/vapor/account/list-orders?address=您的侧链地址](https://bcapi.bystack.com/api/v3/vapor/account/list-orders?address=您的侧链地址)  
+* Request Url:[https://bcapi.movapi.com/api/v3/vapor/account/list-orders?address=您的侧链地址](https://bcapi.movapi.com/api/v3/vapor/account/list-orders?address=您的侧链地址)  
 * Request parameter: 
 
   | name | type | description |
@@ -130,7 +130,7 @@ side: ["", "buy", "sell"]
 
 ```
 # Request
-POST https://bcapi.bystack.com/api/v3/vapor/account/list-orders?address=您的侧链地址
+POST https://bcapi.movapi.com/api/v3/vapor/account/list-orders?address=您的侧链地址
 
 {
   'symbol': 'BTC/USDT',
